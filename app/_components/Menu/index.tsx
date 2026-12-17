@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -10,7 +10,7 @@ export default function Menu() {
   const [isOpen, setOpen] = useState<boolean>(false);
   const open = () => setOpen(true);
   const close = () => setOpen(false);
-  
+
   return (
     <div>
       <nav className={cx(styles.nav, isOpen && styles.open)}>
@@ -26,13 +26,13 @@ export default function Menu() {
           </li>
         </ul>
         <button className={cx(styles.button, styles.close)} onClick={close}>
-          <Image 
+          <Image
             src="/clase.svg"
             alt="閉じる"
             width={24}
             height={24}
             priority
-            />
+          />
         </button>
       </nav>
       <button className={styles.button} onClick={open}>
